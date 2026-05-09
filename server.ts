@@ -1,6 +1,9 @@
 import { serve } from 'remix/node-serve'
 
+import { runMigrations } from './app/data/db.ts'
 import { router } from './app/router.ts'
+
+await runMigrations()
 
 const port = process.env.PORT ? Number.parseInt(process.env.PORT, 10) : 44100
 
