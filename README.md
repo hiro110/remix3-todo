@@ -1,87 +1,27 @@
-# Welcome to React Router!
+# Remix3 Todo
 
-A modern, production-ready template for building full-stack React applications using React Router.
+A minimal Remix application starter with a home page and an auth page.
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+## Starter Shape
 
-## Features
+- `app/controllers/home.tsx` owns the home page.
+- `app/controllers/auth.tsx` owns the auth page.
+- `app/routes.ts` defines the route contract.
+- `app/router.ts` wires routes to handlers.
+- `app/ui/` holds the shared document and layout wrappers.
+- `app/utils/render.tsx` centralizes HTML response rendering.
 
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
+## Growing The App
 
-## Getting Started
+- Start with flat route files and only introduce route folders when a route needs multiple actions or route-owned modules.
+- Add directories like `app/data/`, `app/middleware/`, `public/`, or `test/` when the app actually needs them.
+- Move shared UI into `app/ui/` once more than one route needs it.
 
-### Installation
+## Commands
 
-Install the dependencies:
-
-```bash
-npm install
+```sh
+pnpm i
+pnpm run start
+pnpm test
+pnpm run typecheck
 ```
-
-### Development
-
-Start the development server with HMR:
-
-```bash
-npm run dev
-```
-
-Your application will be available at `http://localhost:5173`.
-
-## Building for Production
-
-Create a production build:
-
-```bash
-npm run build
-```
-
-## Deployment
-
-### Docker Deployment
-
-To build and run using Docker:
-
-```bash
-docker build -t my-app .
-
-# Run the container
-docker run -p 3000:3000 my-app
-```
-
-The containerized application can be deployed to any platform that supports Docker, including:
-
-- AWS ECS
-- Google Cloud Run
-- Azure Container Apps
-- Digital Ocean App Platform
-- Fly.io
-- Railway
-
-### DIY Deployment
-
-If you're familiar with deploying Node applications, the built-in app server is production-ready.
-
-Make sure to deploy the output of `npm run build`
-
-```
-├── package.json
-├── package-lock.json (or pnpm-lock.yaml, or bun.lockb)
-├── build/
-│   ├── client/    # Static assets
-│   └── server/    # Server-side code
-```
-
-## Styling
-
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
-
----
-
-Built with ❤️ using React Router.
