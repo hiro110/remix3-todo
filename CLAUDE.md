@@ -15,23 +15,7 @@ pnpm typecheck    # TypeScript check
 
 ## Remix 3 Framework Reference
 
-@.agents/skills/remix/SKILL.md
-
-### Sub-references (load only what the task needs)
-
-| Task | Reference file |
-|------|---------------|
-| Routes, controllers, actions | @.agents/skills/remix/references/routing-and-controllers.md |
-| Middleware, server setup | @.agents/skills/remix/references/middleware-and-server.md |
-| Database, validation, schemas | @.agents/skills/remix/references/data-and-validation.md |
-| Auth, sessions, cookies | @.agents/skills/remix/references/auth-and-sessions.md |
-| Component model (Handle, state) | @.agents/skills/remix/references/component-model.md |
-| Mixins, styling, events | @.agents/skills/remix/references/mixins-styling-events.md |
-| Hydration, frames, navigation | @.agents/skills/remix/references/hydration-frames-navigation.md |
-| Assets, browser modules | @.agents/skills/remix/references/assets-and-browser-modules.md |
-| Testing patterns | @.agents/skills/remix/references/testing-patterns.md |
-| Animations | @.agents/skills/remix/references/animate-elements.md |
-| Custom mixins | @.agents/skills/remix/references/create-mixins.md |
+Remix 3 のパターン・API リファレンスは `.claude/skills/remix/` にあります（`.agents/skills/remix/` へのシムリンク）。
 
 ## Project Layout
 
